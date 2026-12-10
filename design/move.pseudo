@@ -9,17 +9,42 @@
 
 # TODO 1: Identify the information the movement process needs.
 # Consider the player's current room and movement command.
+SET current_room TO "Foyer"
+SET rooms_map TO map of rooms with valid North, South, East, and West connections
+SET direction TO ""
+SET game_over TO FALSE
 
 # TODO 2: Prompt for and receive the player's movement command.
-
+OUTPUT "Enter a direction to move (North, South, East, or West):"
+    INPUT direction
+    SET direction TO lowercase(direction)
 # TODO 3: Validate whether the requested movement is possible from the
 # current room. Show the decision clearly.
+IF direction IS a valid exit from current_room in rooms_map:
 
 # TODO 4: Describe what happens when the movement command is valid.
 # Include the room update and player output.
+SET current_room TO destination room for direction from current_room
+        OUTPUT "You move " + direction + " to the " + current_room + "."
+        OUTPUT description of current_room and any item or villain present
+
+        IF current_room IS villain room:
+            IF player has collected all required items:
+                OUTPUT "You have all the items and defeat the villain! You win!"
+                SET game_over TO TRUE
+            ELSE:
+                OUTPUT "You entered the villain's room too soon! You lose."
+                SET game_over TO TRUE
+            END IF
+        END IF
 
 # TODO 5: Describe what happens when the movement command is invalid.
 # Include the output the player should receive.
+ELSE:
+        OUTPUT "You can't go that way from the " + current_room + ". Try another direction."
+    END IF
 
+END WHILE
 # TODO 6: Show how movement fits into repeated gameplay.
 # The final game continues accepting commands until a required ending occurs.
+WHILE game_over IS FALSE:
