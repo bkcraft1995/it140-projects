@@ -11,21 +11,33 @@ START get_item
 
     # TODO 1: Identify the information the get-item process needs.
     # Consider the current room, item in that room, and player's inventory.
-
+SET current_room TO "Reading Room"
+    SET room_items TO map of rooms to their item (or NONE if no item)
+    SET inventory TO empty list
+    SET item_request TO ""
     # TODO 2: Prompt for and receive the player's get-item command.
-
+OUTPUT "What item do you want to get?"
+    INPUT item_request
+    SET item_request TO lowercase(item_request)
     # TODO 3: Validate whether the requested item is available in the current
     # room. Show the decision clearly.
-
+IF room_items[current_room] IS NOT NONE AND item_request IS lowercase(room_items[current_room]):
     # TODO 4: Describe what happens when the item request is valid.
     # Include the inventory update and player output.
-
+ADD room_items[current_room] TO inventory
+        SET room_items[current_room] TO NONE
+        OUTPUT "You pick up the " + item_request + " and add it to your inventory."
     # TODO 5: Describe what happens when the item request is invalid.
     # Include the output the player should receive.
-
+ELSE:
+        OUTPUT "You cannot get '" + item_request + "' in the " + current_room + "."
+    END IF
     # TODO 6: Show how the process returns to or continues the larger gameplay
     # loop after the command is handled.
+OUTPUT "Returning to main game loop..."
+    RETURN inventory, room_items
 
+END get_item
 END get_item
 
 
