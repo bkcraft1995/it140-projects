@@ -6,26 +6,25 @@
 ## Theme and Storyline
 
 **Theme:**
+Haunted Observatory — a gothic night-shift mystery inside a shadowed star-gazing tower.
 
-TODO: Name and briefly describe your game's theme.
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+As a night-shift archivist inside a haunted observatory, your goal is to explore the rooms and recover six sealed astrolabe relics before midnight, when Vespera, the Shadow Wraith, awakens in the Shadow Belfry. Entering the Shadow Belfry before collecting all six relics—the Brass Key, Star Map, Lens Loupe, Cipher Notebook, Sunstone, and Silver Bell—means falling to the wraith's shadow curse, while gathering every item first lets you seal her away and win.
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. Foyer
+2. Reading Room 
+3. Archive Vault 
+4. Map Hall
+5. Botanical Conservatory 
+6. Short Chart Gallery 
+7. Clocktower Landing 
+8. Shadow Belfry 
 
 Add more rooms if your design needs them.
 
@@ -34,19 +33,19 @@ Add more rooms if your design needs them.
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1.Brass Key - READING ROOM
+2. Cipher Notebook - ARCHIVE VAULT 
+3. Star Map - MAP HALL 
+4. Lens Loupe - BOTANICAL CONSERVATORY 
+5. Sunstone - SHORT CHART GALLERY 
+6. Silver Bell - CLOCKTOWER LANDING 
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Vespera, the Shadow Wraith. A spectral spirit bound to the Shadow Belfry who awakens at midnight to guard the observatory's sealed astrolabe. If you enter the Shadow Belfry before collecting all six relics, she traps you in darkness; once you have every item, you can banish her and win.
 
 ## Storyboard and Map Check
 
